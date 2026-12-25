@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sujal Wagh | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Sujal Wagh, a B.Tech AI and Data Science student. It shows a semester-wise education timeline, project ideas, certificates and a resume summary, with light and dark themes. Its opening shows rotating 3D dots that form the initials SRW and scatter when tapped.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3f1;--ink:#0f2a2e;--mut:#4c6468;--line:#b9ccc8;--acc:#a85a00;--pop:#f2a922;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c2226;--ink:#e6f1ee;--mut:#9bb8b5;--line:#2b4a4e;--acc:#f2a922}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c2226;--ink:#e6f1ee;--mut:#9bb8b5;--line:#2b4a4e;--acc:#f2a922}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 60px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:18px;padding:12px 6vw;overflow-x:auto;white-space:nowrap;z-index:5;align-items:center}
+a{color:inherit}nav a{text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:99px;padding:2px 14px;margin-left:auto;cursor:pointer}
+main{max-width:860px;margin:auto;padding:0 6vw}
+h1,h2,summary b{font-family:Unbounded,sans-serif}
+h1{font-size:clamp(3.6rem,17vw,8rem);line-height:.9;margin:56px 0 20px;font-weight:800;letter-spacing:-.03em}
+h2{font-size:2rem;margin:0 0 18px}
+section{padding:48px 0;border-bottom:1px solid var(--line)}
+header p{font-size:1.15rem;max-width:34em}
+.btn{display:inline-block;background:var(--pop);color:#0f2a2e;padding:10px 20px;border-radius:6px;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+.now{color:var(--acc);font-weight:600}
+.bar{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:14px 0}
+.bar i{height:8px;background:var(--line)}.bar i:first-child{background:var(--pop)}
+dl{margin:0}dt{font-weight:600;margin-top:14px}dd{margin:0;color:var(--mut)}
+footer{padding:32px 6vw;text-align:center;color:var(--mut)}
+
+:root{--bg:#f2f4fd;--ink:#12153d;--mut:#4d5278;--line:#c3c8ea;--acc:#2b35d8;--pop:#ff5fa2}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#11133a;--ink:#eef0ff;--mut:#adb2dc;--line:#31356e;--acc:#8f9bff}}
+:root[data-theme="dark"]{--bg:#11133a;--ink:#eef0ff;--mut:#adb2dc;--line:#31356e;--acc:#8f9bff}
+body{background-image:radial-gradient(var(--line) 1px,transparent 1px);background-size:22px 22px}
+h1{font-size:clamp(2.6rem,12vw,5.5rem);line-height:1.05;margin:8px 0 16px}
+h2{font-size:1.4rem;color:var(--acc)}
+#dots{display:block;width:100%;height:min(62vw,360px);margin-top:20px;touch-action:pan-y;cursor:pointer}
+.hint{color:var(--mut);font-size:.9rem;margin:0}
+section{border:0;background:var(--bg);border-left:5px solid var(--acc);padding:24px 20px;margin:28px 0;border-radius:0 22px 22px 0}
+.btn{background:var(--ink);color:var(--bg);border-radius:99px}
+.bar{gap:0;border:2px solid var(--ink)}
+.bar i{height:auto;background:none;font:600 .8rem monospace;text-align:center;padding:8px 0;border-right:1px solid var(--line)}
+.bar i:first-child{background:var(--pop);color:#12153d}
+#certs dl{display:grid;grid-auto-flow:column;grid-auto-columns:min(72%,240px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+#certs dl div{border:2px solid var(--ink);border-radius:16px;padding:16px;scroll-snap-align:start}
+#certs dt{margin:0 0 8px}
+</style></head><body>
+<nav><a href="#about">About</a><a href="#journey">Journey</a><a href="#projects">Projects</a><a href="#certs">Certificates</a><a href="#resume">Resume</a><a href="#contact">Contact</a><button id="t">Theme</button></nav>
+<main>
+<header><canvas id="dots" role="img" aria-label="Rotating 3D dots forming the initials SRW. Tap to scatter them."></canvas><p class="hint">Tap the dots to scatter the data. Watch it find its pattern again.</p><h1>Sujal<br>Wagh</h1>
+<p>B.Tech student in Artificial Intelligence and Data Science at R. C. Patel Institute of Technology, Shirpur.</p>
+<a class="btn" href="#projects">See projects</a><a class="btn" href="#resume">View resume</a></header>
+<section id="about"><h2>About me</h2><p>I study AI and Data Science. My strengths are maths, learning, thinking fast, C programming, and using AI tools properly in my work, checking the results to avoid mistakes.</p></section>
+<section id="journey"><h2>My education journey</h2>
+<p>B.Tech, AI &amp; DS: semester 1 of 8 in progress</p><div class="bar" aria-label="Semester 1 of 8"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i></div>
+<details open><summary><b>Semester 1</b><span class="now">In progress</span></summary><p>Programming in C, Engineering Mathematics, Quantum Physics, Applied Mechanics and Robotics. Also completed Git and GitHub, Generative AI and Excel courses.</p></details>
+<details><summary><b>Semesters 2 to 8</b><span>Upcoming</span></summary><p>Skills will be added as I learn them.</p></details></section>
+<section id="projects"><h2>Projects</h2><dl>
+<dt>SPC case study: employee structure and union</dt><dd>A C program using structures and unions to handle employee data, with a project report.</dd></dl><h3>Working towards</h3><dl>
+<dt>Small language models and mixed-language prompts</dt><dd>Research experiment with Hinglish and Marathi-English prompts.</dd>
+<dt>Personal AI assistant app</dt><dd>Planning stage. Help with study, health and budgeting, with voice control.</dd>
+<dt>Durg, a Maratha siege strategy game</dt><dd>Planning stage. A mobile game.</dd></dl></section>
+<section id="certs"><h2>Certificates and achievements</h2><dl>
+<div><dt>Introduction to Git and GitHub</dt><dd>Google, Coursera, November 2026</dd></div>
+<div><dt>Generative AI Essentials</dt><dd>IBM, Coursera, December 2026</dd></div>
+<div><dt>Excel for Data Analysis</dt><dd>IBM, Coursera, December 2026</dd></div>
+<div><dt>Learn C Programming</dt><dd>CodeChef, December 2026. Also 250 problems solved (Silver badge).</dd></div>
+<div><dt>AI Quiz Off 2026</dt><dd>Rank 11 among 3,410 ranked participants</dd></div>
+<div><dt>RCPIT ACM DSA Arena</dt><dd>Cleared Round 1</dd></div>
+<div><dt>ChatGPT AI QuizOff</dt><dd>Devengers, participation, November 2026</dd></div>
+<div><dt>Copilot Clash: AI Quiz</dt><dd>RGUKT Nuzvid, participation, November 2026</dd></div></dl></section>
+<section id="resume"><h2>Resume</h2><dl>
+<dt>Education</dt><dd>B.Tech AI &amp; DS, RCPIT Shirpur (current)</dd>
+<dt>Skills</dt><dd>C programming, using AI tools carefully for work, Git and GitHub, Excel, generative AI basics</dd>
+<dt>Tools</dt><dd>Dev C++, CodeChef, MS Excel</dd>
+<dt>Activities</dt><dd>Registered for AWS Student AI Bootcamp and Techstorm DBMS Quiz</dd></dl></section>
+<section id="contact"><h2>Contact</h2><p>Email: <a href="mailto:sujalwagh37@gmail.com">sujalwagh37@gmail.com</a><br><a href="https://www.codechef.com/users/rcpit26385757" target="_blank" rel="noopener">CodeChef profile</a><br>AWS Builder Center: @sujalwagh305</p></section>
+</main><footer>Sujal Ramkrishna Wagh</footer>
+<script>
+var r=document.documentElement;try{var s=localStorage.getItem('theme');if(s)r.dataset.theme=s}catch(e){}
+document.getElementById('t').onclick=function(){var d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;r.dataset.theme=d?'light':'dark';try{localStorage.setItem('theme',r.dataset.theme)}catch(e){}};
+</script><script>
+(function(){var c=document.getElementById('dots'),x=c.getContext('2d'),P=[],W,H,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function build(){var d=devicePixelRatio||1;W=c.clientWidth;H=c.clientHeight;c.width=W*d;c.height=H*d;
+var o=document.createElement('canvas');o.width=W;o.height=H;var g=o.getContext('2d');g.font='800 '+Math.min(H*.75,W*.3)+'px system-ui';g.textAlign='center';g.textBaseline='middle';g.fillText('SRW',W/2,H/2);
+var m=g.getImageData(0,0,W,H).data;P=[];for(var z=2;z>=-2;z--)for(var j=0;j<H;j+=6)for(var i=0;i<W;i+=6)if(m[(j*W+i)*4+3]>128)P.push({x:still?i:Math.random()*W,y:still?j:Math.random()*H,a:i,b:j,z:z*9,u:0,v:0});x.setTransform(d,0,0,d,0,0)}
+function draw(){x.clearRect(0,0,W,H);var s=getComputedStyle(document.documentElement),A=s.getPropertyValue('--acc'),B=s.getPropertyValue('--pop');
+var t=still?.45:Math.sin(Date.now()/1400)*.55+tilt,C=Math.cos(t),S=Math.sin(t);P.forEach(function(p){p.u=(p.u+(p.a-p.x)*.012)*.9;p.v=(p.v+(p.b-p.y)*.012)*.9;p.x+=p.u;p.y+=p.v;var X=p.x-W/2,q=600/(600+X*S+p.z*C),front=p.z===-18;x.globalAlpha=front?1:.5-p.z/90;x.fillStyle=front?A:B;x.beginPath();x.arc(W/2+(X*C-p.z*S)*q,H/2+(p.y-H/2)*q,2.2*q,0,7);x.fill()});x.globalAlpha=1;requestAnimationFrame(draw)}
+c.onclick=function(){if(!still)P.forEach(function(p){p.u=(Math.random()-.5)*30;p.v=(Math.random()-.5)*30})};
+var tilt=0;c.onpointermove=function(e){if(!still)tilt=(e.offsetX/W-.5)*.7};c.onpointerleave=function(){tilt=0};var w=innerWidth;addEventListener('resize',function(){if(innerWidth!==w){w=innerWidth;build()}});build();draw()})();
+</script></body></html>
